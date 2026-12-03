@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- 서울시 실시간 지하철 API는 http만 제공 -->
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">swopenapi.seoul.go.kr</domain>
+    </domain-config>
+</network-security-config>
